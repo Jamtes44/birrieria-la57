@@ -1,436 +1,393 @@
-<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Birriería La 57 | Un pedacito de México en La Palma</title>
-  <meta name="description" content="Tacos de birria con consomé, el único ramen de birria de Palmira, burritos y nachos. Sedes Las Mercedes y Pasarela de La Italia, todos los días de 6 pm a 11 pm.">
-  <link rel="icon" href="images/logo.jpg">
-  <meta property="og:title" content="Birriería La 57 | Un pedacito de México en La Palma">
-  <meta property="og:description" content="Los tacos de birria más sabrosos de Palmira. Todos los días de 6 pm a 11 pm.">
-  <meta property="og:image" content="images/p04.jpg">
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script>
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: {
-        'primary': '#FFB4AC',
-        'primary-container': '#D92B2B',
-        'on-primary-container': '#FFF6F4',
-        'secondary': '#FFD889',
-        'secondary-container': '#F5B700',
-        'tertiary': '#70DD81',
-        'tertiary-container': '#008435',
-        'on-tertiary-container': '#E6FFE3',
-        'surface': '#161313',
-        'surface-bright': '#3C3838',
-        'surface-container-lowest': '#100E0E',
-        'surface-container-low': '#1E1B1B',
-        'surface-container': '#221F1F',
-        'surface-container-high': '#2D2929',
-        'surface-container-highest': '#383434',
-        'on-surface': '#E8E1E0',
-        'on-surface-variant': '#E5BDB9',
-        'outline': '#AC8884',
-        'outline-variant': '#5C403D',
-        'inverse-primary': '#BD111A',
-      },
-      borderRadius: { 'sm': '4px', 'DEFAULT': '8px', 'md': '12px', 'lg': '16px', 'xl': '24px', 'full': '9999px' },
-      spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '64px' },
-      fontFamily: {
-        'display': ['"Ranchers"', 'sans-serif'],
-        'headline': ['"Ranchers"', 'sans-serif'],
-        'title': ['"Truculenta"', 'sans-serif'],
-        'body': ['"Truculenta"', 'sans-serif'],
-        'label': ['"Spline Sans Mono"', 'monospace'],
-      },
-      fontSize: {
-        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '0.5px' }],
-        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '0.25px' }],
-        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '0.5px' }],
-        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '0.25px' }],
-        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '0.4px' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.25px' }],
-        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0.25px' }],
-        'title-lg': ['22px', { lineHeight: '28px', fontWeight: '700' }],
-        'title-md': ['18px', { lineHeight: '24px', fontWeight: '700' }],
-        'body-lg': ['18px', { lineHeight: '27px' }],
-        'body-md': ['16px', { lineHeight: '24px' }],
-        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
-      },
-    },
-  },
-};
-</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Spline+Sans+Mono:wght@600&family=Truculenta:opsz,wght@12..72,400;12..72,700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
-  <style>
-    .material-symbols-outlined {
-      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
-      overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
-    }
-    .neon-sign {
-      text-shadow: 0 0 10px rgba(217, 43, 43, 0.85), 0 0 24px rgba(217, 43, 43, 0.45);
-      box-shadow: 0 0 14px rgba(217, 43, 43, 0.35), inset 0 0 10px rgba(217, 43, 43, 0.2);
-    }
-    .hero-glow {
-      background:
-        radial-gradient(600px 400px at 85% 30%, rgba(217, 43, 43, 0.22), transparent 70%),
-        radial-gradient(500px 360px at 10% 90%, rgba(0, 132, 53, 0.16), transparent 70%);
-    }
-    .map-dark { filter: invert(0.9) hue-rotate(180deg) saturate(0.6) brightness(0.9); }
-    html { scroll-padding-top: 88px; }
-  </style>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birriería La 57 | Tacos de birria con consomé en Palmira</title>
+<meta name="description" content="Tacos de birria con consomé, ramen de birria, quesatacos, burritos y nachos. Dos sedes en Palmira: Las Mercedes y Pasarela de La Italia. Todos los días de 6 pm a 11 pm.">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#0B0A09; --chile:#D7261E; --consome:#8E1A12; --consome-2:#6E120C;
+  --tortilla:#E8A21A; --queso:#F6C945; --nopal:#2E8B3E; --hueso:#F4EFE6;
+  --slab:'Alfa Slab One', Georgia, serif;
+  --sans:'Archivo', system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--negro);color:var(--hueso);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wa{display:inline-flex;align-items:center;gap:.6em;background:var(--chile);color:var(--hueso);text-decoration:none;font-weight:800;font-stretch:90%;text-transform:uppercase;letter-spacing:.02em;padding:.95em 1.5em;border-radius:999px;transition:background .2s,transform .2s}
+.wa:hover{background:#F0332A;transform:translateY(-2px)}
+.wa svg{width:1.25em;height:1.25em;flex:none}
+.wa.claro{background:var(--hueso);color:var(--consome)}
+.wa.claro:hover{background:#fff}
+
+/* NAV */
+.nav{position:fixed;inset:14px 14px auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:8px 10px 8px 8px;border-radius:999px;background:rgba(11,10,9,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(244,239,230,.1)}
+.nav .logo{display:block;width:58px;height:58px;border-radius:50%;overflow:hidden;flex:none}
+.nav .logo img{width:100%;height:100%;object-fit:cover;object-position:46% 50%;transform:scale(1.25)}
+.nav ul{display:flex;gap:30px;list-style:none;font-weight:600;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.85}
+.nav ul a:hover{opacity:1;color:var(--queso)}
+.nav .wa{padding:.8em 1.3em;font-size:14px}
+
+/* HERO */
+.hero{position:relative;height:100svh;min-height:640px;max-height:1100px;overflow:hidden;background:var(--negro)}
+.hero h1{position:absolute;left:0;right:0;top:46%;transform:translateY(-62%);text-align:center;font-family:var(--slab);font-weight:400;font-size:24.5vw;line-height:.8;letter-spacing:-.02em;color:var(--chile);z-index:1;user-select:none;white-space:nowrap}
+.hero h1 span{display:block;font-family:var(--sans);font-size:.1em;font-weight:800;font-stretch:75%;letter-spacing:.32em;color:var(--hueso);margin-top:.5em;text-transform:uppercase;padding-left:.32em}
+.frame{position:absolute;left:50%;top:50%;width:clamp(220px,21vw,330px);aspect-ratio:9/16;transform:translate(-50%,-50%) rotate(-5deg);z-index:2;border-radius:20px;overflow:hidden;background:#2a1a12 url(img/tacos.jpg) center/cover;box-shadow:0 40px 80px rgba(0,0,0,.7),0 0 0 7px var(--hueso)}
+.frame video{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.frame video.on{opacity:1}
+.caldo{position:absolute;left:0;right:0;bottom:0;height:24%;z-index:3;background:linear-gradient(180deg,var(--chile) 0%,var(--consome) 38%,var(--consome-2) 100%)}
+.caldo .ola{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:46px}
+.caldo .in{position:relative;height:100%;max-width:1400px;margin:0 auto;padding:0 40px 28px;display:flex;align-items:flex-end;justify-content:space-between;gap:32px}
+.caldo p{font-family:var(--slab);font-size:clamp(22px,2.3vw,34px);line-height:1.05;max-width:15em;color:var(--hueso)}
+.caldo p em{font-style:normal;color:var(--queso)}
+.caldo .acc{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.caldo .ver{font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.esq{position:absolute;z-index:4;font-weight:600;font-size:15px;line-height:1.35}
+.esq b{display:block;font-family:var(--slab);font-weight:400;font-size:22px;color:var(--queso);line-height:1.1}
+.esq.tl{left:40px;top:118px}
+.esq.tr{right:40px;top:118px;text-align:right}
+
+/* CARTA */
+.carta{background:var(--consome-2);padding:110px 0 120px;position:relative}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.titulo{font-family:var(--slab);font-weight:400;font-size:clamp(64px,11vw,170px);line-height:.85;letter-spacing:-.01em;color:var(--queso)}
+.carta .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.carta .cab p{max-width:24em;font-size:18px;opacity:.9}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:90px}
+.fotos figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:#000}
+.fotos figure:nth-child(even){transform:translateY(34px)}
+.fotos img{width:100%;height:100%;object-fit:cover;object-position:50% 78%;transition:transform .5s}
+.fotos figure:hover img{transform:scale(1.05)}
+.fotos figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.fotos figcaption b{font-family:var(--slab);font-weight:400;font-size:22px;line-height:1.05}
+.fotos figcaption span{font-weight:800;font-stretch:75%;font-size:26px;color:var(--queso);white-space:nowrap}
+.tablero{display:grid;grid-template-columns:1fr 1fr;gap:0 80px}
+.grupo h3{font-family:var(--slab);font-weight:400;font-size:30px;color:var(--hueso);padding-bottom:14px;border-bottom:3px solid var(--queso);margin:0 0 6px}
+.grupo+.grupo{margin-top:0}
+.col .grupo+.grupo{margin-top:56px}
+.plato{padding:18px 0;border-bottom:1px solid rgba(244,239,230,.16)}
+.plato .l{display:flex;align-items:baseline;gap:14px}
+.plato .n{font-family:var(--slab);font-weight:400;font-size:21px;color:var(--queso);line-height:1.15}
+.plato .r{flex:1;border-bottom:2px dotted rgba(244,239,230,.3);transform:translateY(-5px)}
+.plato .p{font-weight:800;font-stretch:72%;font-size:26px;line-height:1;white-space:nowrap}
+.plato .p small{font-size:.62em;font-weight:600;opacity:.75;margin-right:6px}
+.plato .d{font-size:15px;opacity:.78;margin-top:4px;max-width:34em}
+
+/* RAMEN */
+.ramen{background:var(--negro);padding:130px 0;overflow:hidden}
+.ramen .wrap{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:90px;align-items:center}
+.ramen .vid{border-radius:20px;overflow:hidden;aspect-ratio:9/16;background:#222 url(img/ramen.jpg) center/cover;transform:rotate(3deg);box-shadow:0 0 0 7px var(--queso),0 40px 80px rgba(0,0,0,.6)}
+.ramen .vid video{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.ramen .vid video.on{opacity:1}
+.ramen h2{font-family:var(--slab);font-weight:400;font-size:clamp(60px,9vw,150px);line-height:.86;color:var(--hueso)}
+.ramen h2 em{font-style:normal;color:var(--chile)}
+.ramen .precio{display:inline-block;margin:34px 0 26px;font-weight:800;font-stretch:72%;font-size:64px;line-height:1;color:var(--queso)}
+.ramen p{font-size:20px;max-width:28em;opacity:.9}
+.ramen p+p{margin-top:12px;font-size:16px;opacity:.7}
+
+/* PROMOS */
+.promos{background:var(--queso);color:var(--negro);padding:110px 0 120px}
+.promos .titulo{color:var(--negro);font-size:clamp(48px,7.4vw,118px);max-width:11em}
+.promos .bajada{font-size:19px;font-weight:600;margin:26px 0 60px;max-width:34em}
+.semana{display:grid;grid-template-columns:repeat(5,1fr);border-top:4px solid var(--negro)}
+.dia{padding:26px 22px 30px;border-right:2px solid rgba(11,10,9,.25)}
+.dia:last-child{border-right:0}
+.dia h4{font-family:var(--slab);font-weight:400;font-size:28px;line-height:1;margin-bottom:22px;color:var(--consome)}
+.dia .que{font-weight:700;font-size:19px;line-height:1.25}
+.dia .cuanto{font-weight:800;font-stretch:72%;font-size:52px;line-height:1;margin-top:14px}
+.dia .cuanto small{display:block;font-size:15px;font-stretch:100%;font-weight:600;margin-top:6px}
+.dia a{display:inline-block;margin-top:14px;font-weight:700;font-size:15px;text-underline-offset:4px}
+.dia.hoy{background:var(--negro);color:var(--hueso)}
+.dia.hoy h4{color:var(--queso)}
+
+/* CELEBRA */
+.celebra{padding:130px 0;background:var(--negro)}
+.celebra .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.collage{position:relative;height:640px}
+.collage img{position:absolute;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.collage img:nth-child(1){left:0;top:40px;width:52%;height:78%;transform:rotate(-4deg);outline:7px solid var(--hueso)}
+.collage img:nth-child(2){right:4%;top:0;width:44%;height:56%;transform:rotate(5deg);outline:7px solid var(--chile)}
+.collage img:nth-child(3){right:0;bottom:0;width:46%;height:42%;transform:rotate(-2deg);outline:7px solid var(--queso);object-position:50% 30%}
+.celebra h2{font-family:var(--slab);font-weight:400;font-size:clamp(52px,6.6vw,104px);line-height:.9;color:var(--hueso)}
+.celebra h2 em{font-style:normal;color:var(--queso)}
+.celebra p{font-size:20px;margin:28px 0 36px;max-width:26em;opacity:.9}
+
+/* SEDES */
+.sedes{background:var(--chile);padding:110px 0 120px}
+.sedes .titulo{color:var(--hueso)}
+.sedes .bajada{font-size:20px;font-weight:600;margin:22px 0 60px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sede{background:var(--negro);border-radius:20px;overflow:hidden}
+.sede iframe{width:100%;height:330px;border:0;display:block;filter:grayscale(1) invert(.9) contrast(.95) brightness(.95)}
+.sede .info{padding:30px 32px 34px}
+.sede h3{font-family:var(--slab);font-weight:400;font-size:40px;line-height:1;color:var(--queso)}
+.sede .dir{font-size:20px;font-weight:600;margin:12px 0 4px}
+.sede .hor{opacity:.75}
+.sede a.ir{display:inline-block;margin-top:20px;font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
+
+/* FOOTER */
+footer{background:var(--negro);padding:90px 0 40px;overflow:hidden}
+footer .grande{font-family:var(--slab);font-size:clamp(44px,8.4vw,140px);line-height:.9;color:var(--chile);margin-bottom:56px}
+footer .fila{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-top:30px;border-top:1px solid rgba(244,239,230,.15);font-size:15px}
+footer .fila img{width:78px;height:78px;border-radius:50%;object-fit:cover;transform:scale(1)}
+footer .links{display:flex;gap:28px;font-weight:700}
+footer .links a{text-decoration:none}
+footer .links a:hover{color:var(--queso)}
+footer small{opacity:.5}
+
+/* RESPONSIVE */
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .fotos{grid-template-columns:repeat(2,1fr)}
+  .tablero{grid-template-columns:1fr}
+  .col+.col{margin-top:56px}
+  .semana{grid-template-columns:1fr 1fr}
+  .dia{border-bottom:2px solid rgba(11,10,9,.25)}
+  .ramen .wrap,.celebra .wrap{grid-template-columns:1fr;gap:60px}
+  .ramen .vid{max-width:340px}
+  .dos{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .nav{inset:10px 10px auto}
+  .nav .logo{width:50px;height:50px}
+  .nav .wa{font-size:13px;padding:.75em 1.1em}
+  .hero{min-height:600px}
+  .hero h1{font-size:25vw;top:27%}
+  .hero h1 span{font-size:.13em;letter-spacing:.22em}
+  .frame{width:44vw;top:54%}
+  .caldo{height:27%}
+  .caldo .ola{height:28px}
+  .caldo .in{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:16px;padding:0 20px 22px}
+  .caldo p{font-size:22px}
+  .caldo .acc{justify-content:flex-start}
+  .esq{font-size:13px}
+  .esq b{font-size:17px}
+  .esq.tl{left:20px;top:88px}
+  .esq.tr{right:20px;top:88px}
+  .carta,.promos,.sedes{padding:80px 0 90px}
+  .ramen,.celebra{padding:90px 0}
+  .carta .cab{flex-direction:column;align-items:flex-start;gap:20px}
+  .fotos{gap:12px;margin-bottom:70px}
+  .fotos figure:nth-child(even){transform:translateY(22px)}
+  .fotos figcaption{flex-direction:column;align-items:flex-start;gap:2px;padding:50px 12px 12px}
+  .fotos figcaption b{font-size:17px}
+  .fotos figcaption span{font-size:22px}
+  .plato .n{font-size:18px}
+  .plato .p{font-size:22px}
+  .ramen .precio{font-size:52px}
+  .semana{grid-template-columns:1fr}
+  .dia{border-right:0}
+  .collage{height:460px}
+  .sede iframe{height:260px}
+  .sede h3{font-size:32px}
+  footer .fila{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<body>
 
-  <!-- Header fijo -->
-  <header class="sticky top-0 z-50 bg-surface-container-lowest/95 backdrop-blur border-b border-outline-variant">
-    <!-- Papel picado -->
-    <div class="w-full h-3 overflow-hidden" aria-hidden="true">
-      <svg class="w-full h-3" preserveAspectRatio="none" viewBox="0 0 1200 12">
-        <defs>
-          <pattern id="papel-picado" width="90" height="12" patternUnits="userSpaceOnUse">
-            <polygon points="0,0 30,0 15,12" fill="#D92B2B"></polygon>
-            <polygon points="30,0 60,0 45,12" fill="#F5B700"></polygon>
-            <polygon points="60,0 90,0 75,12" fill="#008435"></polygon>
-          </pattern>
-        </defs>
-        <rect width="1200" height="12" fill="url(#papel-picado)"></rect>
-      </svg>
+<nav class="nav">
+  <a class="logo" href="#inicio" aria-label="Birriería La 57, inicio"><img src="img/logo.jpg" alt="Logo de Birriería La 57"></a>
+  <ul>
+    <li><a href="#carta">Carta</a></li>
+    <li><a href="#promos">Promos</a></li>
+    <li><a href="#celebra">Celebraciones</a></li>
+    <li><a href="#sedes">Sedes</a></li>
+  </ul>
+  <a class="wa" href="https://wa.me/573225136366" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+    Pedir
+  </a>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="esq tl"><b>Todos los días</b>6 pm a 11 pm</div>
+  <div class="esq tr"><b>Palmira</b>Las Mercedes<br>Pasarela de La Italia</div>
+
+  <h1>BIRRIA</h1>
+
+  <div class="frame">
+    <video class="lp" data-start="4" src="img/taco.mp4" muted playsinline autoplay preload="auto" aria-label="Taco de birria dorándose en la plancha"></video>
+  </div>
+
+  <div class="caldo">
+    <svg class="ola" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C120 8 240 8 360 24 S600 44 720 26 960 4 1080 20 1320 42 1440 22 V46 H0Z" fill="#D7261E"/></svg>
+    <div class="in">
+      <p>Tacos, pero tacos de birria, <em>que no es lo mismo.</em></p>
+      <div class="acc">
+        <a class="ver" href="#carta">Ver la carta</a>
+        <a class="wa claro" href="https://wa.me/573225136366" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+          Pedir por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="carta" id="carta">
+  <div class="wrap">
+    <div class="cab">
+      <h2 class="titulo">La carta</h2>
+      <p>Birria de res desmechada, queso derretido y consomé para mojar.</p>
     </div>
 
-    <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl py-2.5 flex items-center justify-between gap-3">
-      <a href="#inicio" class="inline-flex items-center gap-2.5 min-w-0 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
-        <img src="images/logo.jpg" alt="Logo de Birriería La 57" class="w-11 h-11 md:w-12 md:h-12 rounded-full border-2 border-secondary-container shrink-0 object-cover">
-        <div class="flex flex-col leading-none min-w-0">
-          <span class="font-display text-title-lg md:text-headline-md text-primary-container tracking-wide whitespace-nowrap">BIRRIERÍA LA 57</span>
-          <span class="font-label text-label-sm text-secondary uppercase">Palmira, Valle</span>
+    <div class="fotos">
+      <figure><img src="img/tacos.jpg" alt="Tacos de birria dorados con consomé y limón" loading="lazy"><figcaption><b>Combo #1</b><span>$27k</span></figcaption></figure>
+      <figure><img src="img/quesatacos.jpg" alt="Quesatacos de birria" loading="lazy"><figcaption><b>Quesatacos</b><span>$24k</span></figcaption></figure>
+      <figure><img src="img/nachos.jpg" alt="Nachos carnudos con birria y cheddar" loading="lazy"><figcaption><b>Nachos carnudos</b><span>$20k</span></figcaption></figure>
+      <figure><img src="img/burrito.jpg" alt="Burrito de birria abierto" loading="lazy"><figcaption><b>Burrito</b><span>$25k</span></figcaption></figure>
+    </div>
+
+    <div class="tablero">
+      <div class="col">
+        <div class="grupo">
+          <h3>Combos</h3>
+          <div class="plato"><div class="l"><span class="n">Combo #1</span><i class="r"></i><span class="p">$27k</span></div><p class="d">3 tacos de birria, queso, pico de gallo, consomé, bebida, sour cream y salsa de chipotle ahumado.</p></div>
+          <div class="plato"><div class="l"><span class="n">Combo #2</span><i class="r"></i><span class="p">$63k</span></div><p class="d">10 tacos de birria, queso, pico de gallo, consomé, 2 bebidas, sour cream y chipotle ahumado.</p></div>
+          <div class="plato"><div class="l"><span class="n">Combo #3</span><i class="r"></i><span class="p">$64k</span></div><p class="d">Nachos para dos personas, 4 tacos, consomé, 2 bebidas y salsas de la casa.</p></div>
+          <div class="plato"><div class="l"><span class="n">Combo #4</span><i class="r"></i><span class="p">$73.5k</span></div><p class="d">Nachos carnudos para dos, 2 tacos, 2 quesatacos, consomé de birria, 2 bebidas y salsas de la casa.</p></div>
+          <div class="plato"><div class="l"><span class="n">Combo infantil</span><i class="r"></i><span class="p">$23k</span></div><p class="d">3 quesadillas solo queso, jugo de cajita y pastel.</p></div>
         </div>
+      </div>
+      <div class="col">
+        <div class="grupo">
+          <h3>Platos de birria</h3>
+          <div class="plato"><div class="l"><span class="n">Quesatacos</span><i class="r"></i><span class="p">$24k</span></div><p class="d">Tortillas de queso, birria de res, pico de gallo, sour cream y salsa de chipotle.</p></div>
+          <div class="plato"><div class="l"><span class="n">Burritos</span><i class="r"></i><span class="p">$25k</span></div><p class="d">Tortilla de harina de trigo, birria, fríjoles con chile, guacamole, queso, sour cream y chipotle.</p></div>
+          <div class="plato"><div class="l"><span class="n">Quesadillas</span><i class="r"></i><span class="p">$28k</span></div><p class="d">Tortilla de harina de trigo, birria, queso, fríjol refrito, pico de gallo y sour cream.</p></div>
+          <div class="plato"><div class="l"><span class="n">5 Flautas</span><i class="r"></i><span class="p">$26k</span></div><p class="d">Tortilla de maíz crocante, birria, queso, guacamole, sour cream y pico de gallo.</p></div>
+          <div class="plato"><div class="l"><span class="n">Ramen de birria</span><i class="r"></i><span class="p">$16k</span></div><p class="d">Consomé, birria, spaghetti, queso, pico de gallo, cheddar y sour cream.</p></div>
+        </div>
+        <div class="grupo">
+          <h3>Para picar</h3>
+          <div class="plato"><div class="l"><span class="n">Nachos carnudos</span><i class="r"></i><span class="p"><small>personal</small>$20k</span></div><p class="d">Totopos de maíz, birria desmechada, fríjol refrito, pico de gallo, guacamole y queso cheddar. Para 2 personas: $36k.</p></div>
+          <div class="plato"><div class="l"><span class="n">Dorilocos</span><i class="r"></i><span class="p"><small>desde</small>$17k</span></div><p class="d">Doritos de queso, guacamole, pico de gallo, maíz, queso rallado, sour cream, cheddar y limón. Personal + proteína $21k, grandes $34k.</p></div>
+          <div class="plato"><div class="l"><span class="n">Maicitos gratinados</span><i class="r"></i><span class="p">$14k</span></div><p class="d">Maíz, queso, doritos, cheddar y sour cream.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ramen" aria-labelledby="ramen-t">
+  <div class="wrap">
+    <div class="vid"><video class="lp" data-start="5" src="img/ramen.mp4" muted playsinline autoplay preload="metadata" aria-label="Ramen de birria con fideos y consomé"></video></div>
+    <div>
+      <h2 id="ramen-t">Ramen<br>de <em>birria</em></h2>
+      <span class="precio">$16k</span>
+      <p>En Palmira un ramen de birria como este solo lo encuentras acá, en Birriería La 57.</p>
+      <p>Consomé, birria, spaghetti, queso, pico de gallo, cheddar y sour cream.</p>
+    </div>
+  </div>
+</section>
+
+<section class="promos" id="promos">
+  <div class="wrap">
+    <h2 class="titulo">De lunes a viernes andamos de promociones</h2>
+    <p class="bajada">Promos desde 15 mil en las dos sedes. Pregunta por WhatsApp cuál está activa hoy.</p>
+    <div class="semana">
+      <div class="dia" data-d="1"><h4>Lunes</h4><p class="que">Nachos personales + bebida</p><p class="cuanto">$16k</p></div>
+      <div class="dia" data-d="2"><h4>Martes</h4><p class="que">Promo del día</p><a href="https://wa.me/573225136366" target="_blank" rel="noopener">Preguntar por WhatsApp</a></div>
+      <div class="dia" data-d="3"><h4>Miércoles</h4><p class="que">Nachos carnudos en promoción</p><a href="https://wa.me/573225136366" target="_blank" rel="noopener">Preguntar el precio</a></div>
+      <div class="dia" data-d="4"><h4>Jueves</h4><p class="que">Quesadilla de birria</p><p class="cuanto">$18k</p></div>
+      <div class="dia" data-d="5"><h4>Viernes</h4><p class="que">Burrito en promoción, cada viernes del año</p><a href="https://wa.me/573225136366" target="_blank" rel="noopener">Preguntar el precio</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="celebra" id="celebra">
+  <div class="wrap">
+    <div class="collage">
+      <img src="img/p05.jpg" alt="Celebración de cumpleaños en Birriería La 57" loading="lazy">
+      <img src="img/p07.jpg" alt="Torta de los 4 años de Birriería La 57" loading="lazy">
+      <img src="img/p12.jpg" alt="El equipo de Birriería La 57 en la terraza de noche" loading="lazy">
+    </div>
+    <div>
+      <h2>Tu grado, aniversario o cumpleaños, <em>a lo mero mero</em></h2>
+      <p>Celébralo con nosotros y con las promociones de lunes a viernes, para que te quede un recuerdo bien chingón.</p>
+      <a class="wa" href="https://wa.me/573225136366?text=Hola%2C%20quiero%20celebrar%20en%20Birrier%C3%ADa%20La%2057" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+        Reservar la celebración
       </a>
-
-      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
-        <a href="#menu" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Menú</a>
-        <a href="#promos" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Promos</a>
-        <a href="#celebraciones" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Celebraciones</a>
-        <a href="#sedes" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Sedes</a>
-      </nav>
-
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 md:px-gutter-lg py-2.5 md:py-3 rounded-full bg-tertiary-container text-on-tertiary-container font-body text-label-lg hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-tertiary">
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
-          <span class="hidden sm:inline">Pedir por WhatsApp</span>
-          <span class="sm:hidden">Pedir</span>
-        </a>
-        <button id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface border border-outline-variant">
-          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
-        </button>
-      </div>
     </div>
+  </div>
+</section>
 
-    <nav id="mobile-nav" aria-label="Menú móvil" class="hidden md:hidden px-4 pb-4 pt-1 border-t border-outline-variant bg-surface-container-low">
-      <a href="#menu" class="block py-2.5 font-body text-title-md text-on-surface">Menú</a>
-      <a href="#promos" class="block py-2.5 font-body text-title-md text-on-surface">Promos</a>
-      <a href="#celebraciones" class="block py-2.5 font-body text-title-md text-on-surface">Celebraciones</a>
-      <a href="#sedes" class="block py-2.5 font-body text-title-md text-on-surface">Sedes</a>
-    </nav>
-  </header>
-
-  <main>
-    <!-- Hero -->
-    <section id="inicio" class="relative overflow-hidden bg-surface-container-lowest">
-      <div class="absolute inset-0 hero-glow" aria-hidden="true"></div>
-
-      <div class="relative z-10 max-w-[1200px] mx-auto px-4 md:px-gutter-xl py-12 lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-gutter-xl items-center">
-        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
-          <div class="inline-flex items-center gap-gutter-md flex-wrap">
-            <span class="px-4 py-1.5 rounded-full border-2 border-primary-container bg-surface-container-lowest font-label text-label-sm text-primary uppercase tracking-widest neon-sign">Viva México</span>
-            <span class="font-label text-label-sm text-secondary uppercase">Todos los días · 6 pm a 11 pm</span>
-          </div>
-
-          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
-            Un pedacito de México en La Palma.
-          </h1>
-
-          <p class="font-body text-title-lg text-secondary max-w-xl text-pretty">
-            Los tacos de birria más sabrosos de Palmira
-          </p>
-
-          <p class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty">
-            Tacos dorados mojados en consomé, el único ramen de birria de la ciudad y cuatro años creciendo poco a poquito, con paso firme.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-            <a href="#menu" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-primary-container text-on-primary-container font-body text-label-lg hover:bg-inverse-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
-              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
-              Ver menú
-            </a>
-            <a href="#sedes" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
-              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
-              Cómo llegar
-            </a>
-          </div>
+<section class="sedes" id="sedes">
+  <div class="wrap">
+    <h2 class="titulo">Dos sedes en Palmira</h2>
+    <p class="bajada">Abiertas todos los días de 6 pm a 11 pm.</p>
+    <div class="dos">
+      <article class="sede">
+        <iframe title="Mapa de la sede Las Mercedes" loading="lazy" src="https://maps.google.com/maps?q=Calle%2057%20%2328-92%2C%20Palmira%2C%20Valle%20del%20Cauca&z=16&output=embed"></iframe>
+        <div class="info">
+          <h3>Las Mercedes</h3>
+          <p class="dir">Calle 57 # 28-92, barrio Las Mercedes</p>
+          <p class="hor">Todos los días, 6 pm a 11 pm</p>
+          <a class="ir" href="https://www.google.com/maps/search/?api=1&query=Calle%2057%20%2328-92%20Palmira%20Valle%20del%20Cauca" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
-
-        <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <div class="relative w-full max-w-[360px]">
-            <div class="absolute -inset-3 rounded-[28px] border-2 border-primary-container neon-sign" aria-hidden="true"></div>
-            <img src="images/p04.jpg" alt="Clienta en Birriería La 57 con nachos y consomé, frente al letrero de neón Viva México" class="relative w-full aspect-[9/14] object-cover object-top rounded-xl">
-          </div>
+      </article>
+      <article class="sede">
+        <iframe title="Mapa de la sede Pasarela de La Italia" loading="lazy" src="https://maps.google.com/maps?q=Calle%206%20%2328bis-63%2C%20Palmira%2C%20Valle%20del%20Cauca&z=16&output=embed"></iframe>
+        <div class="info">
+          <h3>Pasarela de La Italia</h3>
+          <p class="dir">Calle 6 # 28bis-63, Parques de La Italia</p>
+          <p class="hor">Todos los días, 6 pm a 11 pm</p>
+          <a class="ir" href="https://www.google.com/maps/search/?api=1&query=Calle%206%20%2328bis-63%20Palmira%20Valle%20del%20Cauca" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
-      </div>
-    </section>
-
-    <!-- Favoritos -->
-    <section id="menu" class="py-section bg-surface">
-      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-lg">
-          <div class="flex flex-col gap-gutter-xs">
-            <span class="font-label text-label-sm text-secondary uppercase">Sazón de la casa</span>
-            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Los favoritos para entrarle duro</h2>
-          </div>
-          <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
-            Escoge tu antojo y pídelo directo por WhatsApp o ven a cualquiera de nuestras dos sedes.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
-          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
-            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
-              <img src="images/p01.jpg" alt="Plato de tacos de birria con consomé" class="w-full h-full object-cover object-bottom group-hover:scale-105 transition-transform duration-300" loading="lazy">
-            </div>
-            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
-              <span class="font-label text-label-sm text-secondary uppercase">El rey de la casa</span>
-              <h3 class="font-headline text-headline-md text-on-surface">Tacos de birria con consomé</h3>
-              <p class="font-body text-body-md text-on-surface-variant text-pretty">Tortillas doraditas, birria jugosa y su consomé caliente para mojar cada bocado a lo mero mero.</p>
-            </div>
-          </article>
-
-          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
-            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
-              <img src="images/p11.jpg" alt="Ramen de birria con cilantro y limón" class="w-full h-full object-cover object-[center_65%] group-hover:scale-105 transition-transform duration-300" loading="lazy">
-            </div>
-            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
-              <span class="font-label text-label-sm text-tertiary uppercase">Solo en Palmira</span>
-              <h3 class="font-headline text-headline-md text-on-surface">Ramen de birria</h3>
-              <p class="font-body text-body-md text-on-surface-variant text-pretty">En Palmira un ramen de birria como este solo lo encuentras acá. Fideos en nuestro consomé, cilantro y limón.</p>
-            </div>
-          </article>
-
-          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
-            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
-              <img src="images/p09.jpg" alt="Burrito de birria partido a la mitad" class="w-full h-full object-cover object-bottom group-hover:scale-105 transition-transform duration-300" loading="lazy">
-            </div>
-            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
-              <span class="font-label text-label-sm text-secondary uppercase">Para el hambre seria</span>
-              <h3 class="font-headline text-headline-md text-on-surface">Burritos</h3>
-              <p class="font-body text-body-md text-on-surface-variant text-pretty">Bien cargados de birria y dorados a la plancha, para salir bien satisfecho.</p>
-            </div>
-          </article>
-
-          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
-            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
-              <img src="images/p03.jpg" alt="Bandeja de nachos con salsa y tacos en la mesa" class="w-full h-full object-cover object-bottom group-hover:scale-105 transition-transform duration-300" loading="lazy">
-            </div>
-            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
-              <span class="font-label text-label-sm text-secondary uppercase">Para compartir</span>
-              <h3 class="font-headline text-headline-md text-on-surface">Nachos</h3>
-              <p class="font-body text-body-md text-on-surface-variant text-pretty">La bandeja para parchar en mesa con los amigos, con queso, birria y las salsas de la casa.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Promos -->
-    <section id="promos" class="py-section bg-surface-container-low border-y border-outline-variant">
-      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
-          <span class="px-3 py-1 rounded-full border-2 border-secondary-container font-label text-label-sm text-secondary uppercase">Lunes a viernes</span>
-          <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance">De lunes a viernes andamos de promociones</h2>
-          <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl">
-            Cada día de semana hay una promo distinta para caerle con el parche. ¿Cuál es tu favorita? Escríbenos y te contamos la promo del día.
-          </p>
-          <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-secondary-container text-[#402D00] font-body text-label-lg hover:opacity-90 transition-opacity">
-            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_offer</span>
-            Preguntar la promo del día
-          </a>
-        </div>
-        <div class="lg:col-span-5 flex justify-center">
-          <img src="images/p08.jpg" alt="Mesa con tacos, nachos y burritos: conoce nuestras promos" class="w-full max-w-[360px] aspect-[9/14] object-cover rounded-xl border-2 border-secondary-container" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <!-- Celebraciones -->
-    <section id="celebraciones" class="py-section bg-surface">
-      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-        <div class="lg:col-span-5 order-2 lg:order-1 flex justify-center">
-          <img src="images/p05.jpg" alt="Celebración de grado en Birriería La 57 con torta y globos" class="w-full max-w-[360px] aspect-[9/14] object-cover rounded-xl border border-outline-variant" loading="lazy">
-        </div>
-        <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col items-start gap-gutter-lg">
-          <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm uppercase">Grados · Aniversarios · Cumpleaños</span>
-          <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance">
-            Celébralos a lo mero mero con nosotros, que te quede un recuerdo bien chingón.
-          </h2>
-          <p class="font-body text-body-lg text-on-surface-variant text-pretty">
-            Tus fechas especiales merecen lo mejor. Tenemos promociones de lunes a viernes para celebrar en cualquiera de nuestras dos sedes. Escríbenos por WhatsApp y armamos tu celebración.
-          </p>
-          <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-tertiary-container text-on-tertiary-container font-body text-label-lg hover:opacity-90 transition-opacity">
-            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">celebration</span>
-            Reservar por WhatsApp
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Nosotros -->
-    <section id="nosotros" class="py-section bg-surface-container-low border-y border-outline-variant">
-      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
-          <div class="inline-flex items-center gap-gutter-sm">
-            <svg class="w-6 h-6 text-tertiary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C10.9 2 10 2.9 10 4V11H8V8C8 6.9 7.1 6 6 6C4.9 6 4 6.9 4 8V12C4 13.7 5.3 15 7 15H10V20H8V22H16V20H14V13H17C18.7 13 20 11.7 20 10V7C20 5.9 19.1 5 18 5C16.9 5 16 5.9 16 7V9H14V4C14 2.9 13.1 2 12 2Z"></path>
-            </svg>
-            <span class="font-label text-label-sm text-tertiary uppercase">Nuestra historia</span>
-          </div>
-          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">Y aquí seguimos: cuatro años con paso firme</h2>
-          <p class="font-body text-body-lg text-on-surface-variant text-pretty">
-            Somos un equipo joven con buena vibra y amor por la comida mexicana. Llevamos cuatro años en Palmira sirviendo birria caliente, el ramen que nadie más tiene y noches para pasar un ratito bien chingón. Han sido años de enseñanzas, y seguimos dispuestos a mejorar cada día.
-          </p>
-        </div>
-        <div class="lg:col-span-5 flex justify-center">
-          <img src="images/p07.jpg" alt="Equipo de Birriería La 57 celebrando el cuarto aniversario" class="w-full max-w-[420px] aspect-[3/4] object-cover rounded-xl border border-outline-variant" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <!-- Galería -->
-    <section id="galeria" class="py-section bg-surface">
-      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
-          <div class="flex flex-col gap-gutter-xs">
-            <span class="font-label text-label-sm text-secondary uppercase">Antojo en vivo</span>
-            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Así se viven las noches en @birrieria_la57</h2>
-          </div>
-          <a href="https://www.instagram.com/birrieria_la57/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors self-start md:self-auto">
-            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
-            Seguir a @birrieria_la57
-          </a>
-        </div>
-
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-gutter-md">
-          <a href="https://www.instagram.com/birrieria_la57/reel/DgOKtlOgWgV/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p01.jpg" alt="Cómo vender 200 tacos en un día" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/DgDnzP9BFtz/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p02.jpg" alt="Cuando suena mi canción favorita y llega el cliente" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/DfXduDuB-Kf/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p04.jpg" alt="Noche en Birriería La 57 con el neón Viva México" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/DfKpS4FvwYB/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p06.jpg" alt="Halloween en Birriería La 57" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/DePN3AIh5Jo/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p09.jpg" alt="Sede Pasarela de La Italia, Calle 6 # 28bis-63" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/DdcOzg8OfKA/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p11.jpg" alt="Ramen de birria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/Dc_lcReBv5Z/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p12.jpg" alt="El equipo de Birriería La 57 en la sede" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-          <a href="https://www.instagram.com/birrieria_la57/reel/Dee3J0kgsx6/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
-            <img src="images/p08.jpg" alt="Conoce nuestras promos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sedes -->
-    <section id="sedes" class="py-section bg-surface-container-low border-t border-outline-variant">
-      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
-        <div class="flex flex-col gap-gutter-xs max-w-2xl">
-          <span class="font-label text-label-sm text-tertiary uppercase">Palmira, Valle · Todos los días de 6 pm a 11 pm</span>
-          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Caele a cualquiera de nuestras dos sedes</h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
-          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
-            <div class="w-full h-60 bg-surface-container-highest relative border-b border-outline-variant overflow-hidden">
-              <iframe title="Mapa de la sede Las Mercedes, Calle 57 # 28-92, Palmira" src="https://maps.google.com/maps?q=Calle%2057%20%23%2028-92%2C%20Palmira%2C%20Valle%20del%20Cauca%2C%20Colombia&z=16&output=embed" class="absolute inset-0 w-full h-full border-0 map-dark" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-            <div class="p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
-              <div class="flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-tertiary uppercase">Todos los días · 6 pm a 11 pm</span>
-                <h3 class="font-headline text-headline-md text-on-surface">Sede Las Mercedes</h3>
-                <p class="font-body text-body-lg text-on-surface-variant">Calle 57 # 28-92, barrio Las Mercedes, Palmira</p>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Calle+57+%23+28-92+Palmira+Valle+del+Cauca" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors">
-                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
-                Cómo llegar
-              </a>
-            </div>
-          </article>
-
-          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
-            <div class="w-full h-60 bg-surface-container-highest relative border-b border-outline-variant overflow-hidden">
-              <iframe title="Mapa de la sede Pasarela de La Italia, Calle 6 # 28bis-63, Palmira" src="https://maps.google.com/maps?q=Calle%206%20%23%2028bis-63%2C%20Palmira%2C%20Valle%20del%20Cauca%2C%20Colombia&z=16&output=embed" class="absolute inset-0 w-full h-full border-0 map-dark" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-            <div class="p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
-              <div class="flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-tertiary uppercase">Todos los días · 6 pm a 11 pm</span>
-                <h3 class="font-headline text-headline-md text-on-surface">Sede Pasarela de La Italia</h3>
-                <p class="font-body text-body-lg text-on-surface-variant">Calle 6 # 28bis-63, Pasarela de La Italia, Palmira</p>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Calle+6+%23+28bis-63+Palmira+Valle+del+Cauca" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors">
-                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
-                Cómo llegar
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl">
-    <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
-      <div class="flex items-center gap-gutter-sm shrink-0">
-        <img src="images/logo.jpg" alt="" class="w-10 h-10 rounded-full border border-secondary-container">
-        <span class="font-display text-title-lg text-primary-container whitespace-nowrap">BIRRIERÍA LA 57</span>
-      </div>
-      <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
-        <a href="https://www.instagram.com/birrieria_la57/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface-variant hover:text-secondary transition-colors">
-          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
-          @birrieria_la57
-        </a>
-        <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-tertiary hover:opacity-80 transition-opacity">
-          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
-          WhatsApp 322 513 6366
-        </a>
-      </div>
-      <p class="font-label text-label-sm text-outline text-center md:text-right">&copy; 2026 Birriería La 57. Todos los derechos reservados.</p>
+      </article>
     </div>
-  </footer>
+  </div>
+</section>
+</main>
 
-  <script>
-    const btn = document.getElementById('menu-btn');
-    const nav = document.getElementById('mobile-nav');
-    btn.addEventListener('click', () => {
-      const open = nav.classList.toggle('hidden') === false;
-      btn.setAttribute('aria-expanded', open);
-      btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
-      btn.querySelector('span').textContent = open ? 'close' : 'menu';
-    });
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      nav.classList.add('hidden');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.querySelector('span').textContent = 'menu';
-    }));
-  </script>
-</body></html>
+<footer>
+  <div class="wrap">
+    <p class="grande">Un pedacito de México en La Palma.</p>
+    <div class="fila">
+      <img src="img/logo.jpg" alt="Logo de Birriería La 57">
+      <div class="links">
+        <a href="https://wa.me/573225136366" target="_blank" rel="noopener">WhatsApp 322 513 6366</a>
+        <a href="https://www.instagram.com/birrieria_la57/" target="_blank" rel="noopener">Instagram @birrieria_la57</a>
+      </div>
+      <small>Birriería La 57, Palmira, Valle del Cauca</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Reels: loop each one from its clean second (the openings show a ticket printer / a split screen)
+document.querySelectorAll('video.lp').forEach(function(v){
+  var START=+v.dataset.start;
+  function go(){ if(v.currentTime<START) v.currentTime=START; }
+  v.addEventListener('loadedmetadata',go);
+  v.addEventListener('seeked',function(){ v.play().catch(function(){}); });
+  v.addEventListener('timeupdate',function(){
+    if(v.currentTime<START-0.2) return go();
+    v.classList.add('on');
+    if(v.duration && v.currentTime>v.duration-0.35) v.currentTime=START;
+  });
+  v.addEventListener('ended',function(){ v.currentTime=START; v.play(); });
+  if(v.readyState>=1) go();
+});
+// Promos: mark today's day
+(function(){
+  var d=new Date().getDay(), el=document.querySelector('.dia[data-d="'+d+'"]');
+  if(el) el.classList.add('hoy');
+})();
+</script>
+</body>
+</html>
