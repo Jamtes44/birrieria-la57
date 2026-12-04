@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birriería La 57 | Un pedacito de México en La Palma</title>
+  <meta name="description" content="Tacos de birria con consomé, el único ramen de birria de Palmira, burritos y nachos. Sedes Las Mercedes y Pasarela de La Italia, todos los días de 6 pm a 11 pm.">
+  <link rel="icon" href="images/logo.jpg">
+  <meta property="og:title" content="Birriería La 57 | Un pedacito de México en La Palma">
+  <meta property="og:description" content="Los tacos de birria más sabrosos de Palmira. Todos los días de 6 pm a 11 pm.">
+  <meta property="og:image" content="images/p04.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFB4AC',
+        'primary-container': '#D92B2B',
+        'on-primary-container': '#FFF6F4',
+        'secondary': '#FFD889',
+        'secondary-container': '#F5B700',
+        'tertiary': '#70DD81',
+        'tertiary-container': '#008435',
+        'on-tertiary-container': '#E6FFE3',
+        'surface': '#161313',
+        'surface-bright': '#3C3838',
+        'surface-container-lowest': '#100E0E',
+        'surface-container-low': '#1E1B1B',
+        'surface-container': '#221F1F',
+        'surface-container-high': '#2D2929',
+        'surface-container-highest': '#383434',
+        'on-surface': '#E8E1E0',
+        'on-surface-variant': '#E5BDB9',
+        'outline': '#AC8884',
+        'outline-variant': '#5C403D',
+        'inverse-primary': '#BD111A',
+      },
+      borderRadius: { 'sm': '4px', 'DEFAULT': '8px', 'md': '12px', 'lg': '16px', 'xl': '24px', 'full': '9999px' },
+      spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '64px' },
+      fontFamily: {
+        'display': ['"Ranchers"', 'sans-serif'],
+        'headline': ['"Ranchers"', 'sans-serif'],
+        'title': ['"Truculenta"', 'sans-serif'],
+        'body': ['"Truculenta"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '0.5px' }],
+        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '0.25px' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '0.5px' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '0.25px' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '0.4px' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.25px' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0.25px' }],
+        'title-lg': ['22px', { lineHeight: '28px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '27px' }],
+        'body-md': ['16px', { lineHeight: '24px' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+    },
+  },
+};
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ranchers&family=Spline+Sans+Mono:wght@600&family=Truculenta:opsz,wght@12..72,400;12..72,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .neon-sign {
+      text-shadow: 0 0 10px rgba(217, 43, 43, 0.85), 0 0 24px rgba(217, 43, 43, 0.45);
+      box-shadow: 0 0 14px rgba(217, 43, 43, 0.35), inset 0 0 10px rgba(217, 43, 43, 0.2);
+    }
+    .hero-glow {
+      background:
+        radial-gradient(600px 400px at 85% 30%, rgba(217, 43, 43, 0.22), transparent 70%),
+        radial-gradient(500px 360px at 10% 90%, rgba(0, 132, 53, 0.16), transparent 70%);
+    }
+    .map-dark { filter: invert(0.9) hue-rotate(180deg) saturate(0.6) brightness(0.9); }
+    html { scroll-padding-top: 88px; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Header fijo -->
+  <header class="sticky top-0 z-50 bg-surface-container-lowest/95 backdrop-blur border-b border-outline-variant">
+    <!-- Papel picado -->
+    <div class="w-full h-3 overflow-hidden" aria-hidden="true">
+      <svg class="w-full h-3" preserveAspectRatio="none" viewBox="0 0 1200 12">
+        <defs>
+          <pattern id="papel-picado" width="90" height="12" patternUnits="userSpaceOnUse">
+            <polygon points="0,0 30,0 15,12" fill="#D92B2B"></polygon>
+            <polygon points="30,0 60,0 45,12" fill="#F5B700"></polygon>
+            <polygon points="60,0 90,0 75,12" fill="#008435"></polygon>
+          </pattern>
+        </defs>
+        <rect width="1200" height="12" fill="url(#papel-picado)"></rect>
+      </svg>
+    </div>
+
+    <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl py-2.5 flex items-center justify-between gap-3">
+      <a href="#inicio" class="inline-flex items-center gap-2.5 min-w-0 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+        <img src="images/logo.jpg" alt="Logo de Birriería La 57" class="w-11 h-11 md:w-12 md:h-12 rounded-full border-2 border-secondary-container shrink-0 object-cover">
+        <div class="flex flex-col leading-none min-w-0">
+          <span class="font-display text-title-lg md:text-headline-md text-primary-container tracking-wide whitespace-nowrap">BIRRIERÍA LA 57</span>
+          <span class="font-label text-label-sm text-secondary uppercase">Palmira, Valle</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#menu" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Menú</a>
+        <a href="#promos" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Promos</a>
+        <a href="#celebraciones" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Celebraciones</a>
+        <a href="#sedes" class="font-body text-title-md text-on-surface hover:text-secondary transition-colors">Sedes</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 md:px-gutter-lg py-2.5 md:py-3 rounded-full bg-tertiary-container text-on-tertiary-container font-body text-label-lg hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-tertiary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+          <span class="hidden sm:inline">Pedir por WhatsApp</span>
+          <span class="sm:hidden">Pedir</span>
+        </a>
+        <button id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface border border-outline-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" aria-label="Menú móvil" class="hidden md:hidden px-4 pb-4 pt-1 border-t border-outline-variant bg-surface-container-low">
+      <a href="#menu" class="block py-2.5 font-body text-title-md text-on-surface">Menú</a>
+      <a href="#promos" class="block py-2.5 font-body text-title-md text-on-surface">Promos</a>
+      <a href="#celebraciones" class="block py-2.5 font-body text-title-md text-on-surface">Celebraciones</a>
+      <a href="#sedes" class="block py-2.5 font-body text-title-md text-on-surface">Sedes</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="inicio" class="relative overflow-hidden bg-surface-container-lowest">
+      <div class="absolute inset-0 hero-glow" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-[1200px] mx-auto px-4 md:px-gutter-xl py-12 lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-md flex-wrap">
+            <span class="px-4 py-1.5 rounded-full border-2 border-primary-container bg-surface-container-lowest font-label text-label-sm text-primary uppercase tracking-widest neon-sign">Viva México</span>
+            <span class="font-label text-label-sm text-secondary uppercase">Todos los días · 6 pm a 11 pm</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+            Un pedacito de México en La Palma.
+          </h1>
+
+          <p class="font-body text-title-lg text-secondary max-w-xl text-pretty">
+            Los tacos de birria más sabrosos de Palmira
+          </p>
+
+          <p class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty">
+            Tacos dorados mojados en consomé, el único ramen de birria de la ciudad y cuatro años creciendo poco a poquito, con paso firme.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="#menu" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-primary-container text-on-primary-container font-body text-label-lg hover:bg-inverse-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+              Ver menú
+            </a>
+            <a href="#sedes" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+              Cómo llegar
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-[360px]">
+            <div class="absolute -inset-3 rounded-[28px] border-2 border-primary-container neon-sign" aria-hidden="true"></div>
+            <img src="images/p04.jpg" alt="Clienta en Birriería La 57 con nachos y consomé, frente al letrero de neón Viva México" class="relative w-full aspect-[9/14] object-cover object-top rounded-xl">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Favoritos -->
+    <section id="menu" class="py-section bg-surface">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase">Sazón de la casa</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Los favoritos para entrarle duro</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+            Escoge tu antojo y pídelo directo por WhatsApp o ven a cualquiera de nuestras dos sedes.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
+            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+              <img src="images/p01.jpg" alt="Plato de tacos de birria con consomé" class="w-full h-full object-cover object-bottom group-hover:scale-105 transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-sm text-secondary uppercase">El rey de la casa</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Tacos de birria con consomé</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Tortillas doraditas, birria jugosa y su consomé caliente para mojar cada bocado a lo mero mero.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
+            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+              <img src="images/p11.jpg" alt="Ramen de birria con cilantro y limón" class="w-full h-full object-cover object-[center_65%] group-hover:scale-105 transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-sm text-tertiary uppercase">Solo en Palmira</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Ramen de birria</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">En Palmira un ramen de birria como este solo lo encuentras acá. Fideos en nuestro consomé, cilantro y limón.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
+            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+              <img src="images/p09.jpg" alt="Burrito de birria partido a la mitad" class="w-full h-full object-cover object-bottom group-hover:scale-105 transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-sm text-secondary uppercase">Para el hambre seria</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Burritos</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">Bien cargados de birria y dorados a la plancha, para salir bien satisfecho.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col group">
+            <div class="w-full aspect-[4/5] bg-surface-container-high overflow-hidden">
+              <img src="images/p03.jpg" alt="Bandeja de nachos con salsa y tacos en la mesa" class="w-full h-full object-cover object-bottom group-hover:scale-105 transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-sm text-secondary uppercase">Para compartir</span>
+              <h3 class="font-headline text-headline-md text-on-surface">Nachos</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">La bandeja para parchar en mesa con los amigos, con queso, birria y las salsas de la casa.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promos -->
+    <section id="promos" class="py-section bg-surface-container-low border-y border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+          <span class="px-3 py-1 rounded-full border-2 border-secondary-container font-label text-label-sm text-secondary uppercase">Lunes a viernes</span>
+          <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance">De lunes a viernes andamos de promociones</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl">
+            Cada día de semana hay una promo distinta para caerle con el parche. ¿Cuál es tu favorita? Escríbenos y te contamos la promo del día.
+          </p>
+          <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-secondary-container text-[#402D00] font-body text-label-lg hover:opacity-90 transition-opacity">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_offer</span>
+            Preguntar la promo del día
+          </a>
+        </div>
+        <div class="lg:col-span-5 flex justify-center">
+          <img src="images/p08.jpg" alt="Mesa con tacos, nachos y burritos: conoce nuestras promos" class="w-full max-w-[360px] aspect-[9/14] object-cover rounded-xl border-2 border-secondary-container" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Celebraciones -->
+    <section id="celebraciones" class="py-section bg-surface">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5 order-2 lg:order-1 flex justify-center">
+          <img src="images/p05.jpg" alt="Celebración de grado en Birriería La 57 con torta y globos" class="w-full max-w-[360px] aspect-[9/14] object-cover rounded-xl border border-outline-variant" loading="lazy">
+        </div>
+        <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col items-start gap-gutter-lg">
+          <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm uppercase">Grados · Aniversarios · Cumpleaños</span>
+          <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance">
+            Celébralos a lo mero mero con nosotros, que te quede un recuerdo bien chingón.
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+            Tus fechas especiales merecen lo mejor. Tenemos promociones de lunes a viernes para celebrar en cualquiera de nuestras dos sedes. Escríbenos por WhatsApp y armamos tu celebración.
+          </p>
+          <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-tertiary-container text-on-tertiary-container font-body text-label-lg hover:opacity-90 transition-opacity">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">celebration</span>
+            Reservar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="py-section bg-surface-container-low border-y border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <svg class="w-6 h-6 text-tertiary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C10.9 2 10 2.9 10 4V11H8V8C8 6.9 7.1 6 6 6C4.9 6 4 6.9 4 8V12C4 13.7 5.3 15 7 15H10V20H8V22H16V20H14V13H17C18.7 13 20 11.7 20 10V7C20 5.9 19.1 5 18 5C16.9 5 16 5.9 16 7V9H14V4C14 2.9 13.1 2 12 2Z"></path>
+            </svg>
+            <span class="font-label text-label-sm text-tertiary uppercase">Nuestra historia</span>
+          </div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">Y aquí seguimos: cuatro años con paso firme</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+            Somos un equipo joven con buena vibra y amor por la comida mexicana. Llevamos cuatro años en Palmira sirviendo birria caliente, el ramen que nadie más tiene y noches para pasar un ratito bien chingón. Han sido años de enseñanzas, y seguimos dispuestos a mejorar cada día.
+          </p>
+        </div>
+        <div class="lg:col-span-5 flex justify-center">
+          <img src="images/p07.jpg" alt="Equipo de Birriería La 57 celebrando el cuarto aniversario" class="w-full max-w-[420px] aspect-[3/4] object-cover rounded-xl border border-outline-variant" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="py-section bg-surface">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase">Antojo en vivo</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Así se viven las noches en @birrieria_la57</h2>
+          </div>
+          <a href="https://www.instagram.com/birrieria_la57/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors self-start md:self-auto">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+            Seguir a @birrieria_la57
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-gutter-md">
+          <a href="https://www.instagram.com/birrieria_la57/reel/DgOKtlOgWgV/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p01.jpg" alt="Cómo vender 200 tacos en un día" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/DgDnzP9BFtz/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p02.jpg" alt="Cuando suena mi canción favorita y llega el cliente" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/DfXduDuB-Kf/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p04.jpg" alt="Noche en Birriería La 57 con el neón Viva México" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/DfKpS4FvwYB/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p06.jpg" alt="Halloween en Birriería La 57" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/DePN3AIh5Jo/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p09.jpg" alt="Sede Pasarela de La Italia, Calle 6 # 28bis-63" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/DdcOzg8OfKA/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p11.jpg" alt="Ramen de birria" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/Dc_lcReBv5Z/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p12.jpg" alt="El equipo de Birriería La 57 en la sede" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+          <a href="https://www.instagram.com/birrieria_la57/reel/Dee3J0kgsx6/" target="_blank" rel="noopener noreferrer" class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] block group">
+            <img src="images/p08.jpg" alt="Conoce nuestras promos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sedes -->
+    <section id="sedes" class="py-section bg-surface-container-low border-t border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-label text-label-sm text-tertiary uppercase">Palmira, Valle · Todos los días de 6 pm a 11 pm</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Caele a cualquiera de nuestras dos sedes</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+            <div class="w-full h-60 bg-surface-container-highest relative border-b border-outline-variant overflow-hidden">
+              <iframe title="Mapa de la sede Las Mercedes, Calle 57 # 28-92, Palmira" src="https://maps.google.com/maps?q=Calle%2057%20%23%2028-92%2C%20Palmira%2C%20Valle%20del%20Cauca%2C%20Colombia&z=16&output=embed" class="absolute inset-0 w-full h-full border-0 map-dark" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-tertiary uppercase">Todos los días · 6 pm a 11 pm</span>
+                <h3 class="font-headline text-headline-md text-on-surface">Sede Las Mercedes</h3>
+                <p class="font-body text-body-lg text-on-surface-variant">Calle 57 # 28-92, barrio Las Mercedes, Palmira</p>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Calle+57+%23+28-92+Palmira+Valle+del+Cauca" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
+                Cómo llegar
+              </a>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-surface-container border border-outline-variant overflow-hidden flex flex-col">
+            <div class="w-full h-60 bg-surface-container-highest relative border-b border-outline-variant overflow-hidden">
+              <iframe title="Mapa de la sede Pasarela de La Italia, Calle 6 # 28bis-63, Palmira" src="https://maps.google.com/maps?q=Calle%206%20%23%2028bis-63%2C%20Palmira%2C%20Valle%20del%20Cauca%2C%20Colombia&z=16&output=embed" class="absolute inset-0 w-full h-full border-0 map-dark" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-tertiary uppercase">Todos los días · 6 pm a 11 pm</span>
+                <h3 class="font-headline text-headline-md text-on-surface">Sede Pasarela de La Italia</h3>
+                <p class="font-body text-body-lg text-on-surface-variant">Calle 6 # 28bis-63, Pasarela de La Italia, Palmira</p>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Calle+6+%23+28bis-63+Palmira+Valle+del+Cauca" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-body text-label-lg hover:bg-surface-bright transition-colors">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
+                Cómo llegar
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <img src="images/logo.jpg" alt="" class="w-10 h-10 rounded-full border border-secondary-container">
+        <span class="font-display text-title-lg text-primary-container whitespace-nowrap">BIRRIERÍA LA 57</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
+        <a href="https://www.instagram.com/birrieria_la57/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface-variant hover:text-secondary transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+          @birrieria_la57
+        </a>
+        <a href="https://wa.me/573225136366" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-tertiary hover:opacity-80 transition-opacity">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+          WhatsApp 322 513 6366
+        </a>
+      </div>
+      <p class="font-label text-label-sm text-outline text-center md:text-right">&copy; 2026 Birriería La 57. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const nav = document.getElementById('mobile-nav');
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open);
+      btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      btn.querySelector('span').textContent = open ? 'close' : 'menu';
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      nav.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.querySelector('span').textContent = 'menu';
+    }));
+  </script>
+</body></html>
